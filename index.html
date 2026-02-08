@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Happy Chocolate Day Naina 🍫</title>
+
+<style>
+body{
+    margin:0;
+    padding:0;
+    font-family: 'Segoe UI', sans-serif;
+    background: url('https://images.unsplash.com/photo-1549007994-cb92caebd54b') no-repeat center center/cover;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    overflow:hidden;
+}
+
+.card{
+    background: rgba(0,0,0,0.6);
+    padding:30px;
+    border-radius:20px;
+    animation: fadeIn 3s ease-in-out;
+    max-width: 90%;
+}
+
+h1{
+    font-size:28px;
+}
+
+p{
+    font-size:18px;
+    line-height:1.6;
+}
+
+@keyframes fadeIn{
+    from{opacity:0; transform:translateY(40px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+.heart{
+    position:fixed;
+    color:red;
+    animation: float 6s infinite;
+    font-size:24px;
+}
+
+@keyframes float{
+    0%{transform:translateY(100vh);}
+    100%{transform:translateY(-10vh);}
+}
+
+button{
+    margin-top:20px;
+    padding:10px 20px;
+    border:none;
+    border-radius:10px;
+    font-size:16px;
+    cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>Happy Chocolate Day, Naina 🍫❤️</h1>
+    <p>
+        Naina, tum meri life ki sabse sweet chocolate ho.  
+        Jitni meethi ye chocolates hoti hain, usse bhi zyada meethi tumhari smile hai.  
+        Aaj ke din bas itna kehna hai —  
+        Thank you for being in my life. 💖
+    </p>
+
+    <button onclick="playMusic()">Tap for Surprise 🎵</button>
+</div>
+
+<audio id="music" src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"></audio>
+
+<script>
+function playMusic(){
+    document.getElementById('music').play();
+}
+
+// hearts animation
+for(let i=0;i<20;i++){
+    let heart = document.createElement('div');
+    heart.className = 'heart';
+    heart.innerHTML = '❤️';
+    heart.style.left = Math.random()*100 + 'vw';
+    heart.style.animationDuration = (Math.random()*5+3) + 's';
+    document.body.appendChild(heart);
+}
+</script>
+
+</body>
+</html>
